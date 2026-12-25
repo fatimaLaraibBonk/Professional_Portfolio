@@ -24,7 +24,7 @@ export const COLLECTIONS = {
   papers: {
     title: "research papers",
     items: [
-      { caption: "Flood Segmentation", image: "", ...d("fast nuces", "in progress", "comparing diferrent datasets for flood segmentation models.") },
+      { caption: "Flood Segmentation", image: "flood_segmentation.png", ...d("fast nuces", "in progress", "comparing diferrent datasets for flood segmentation models.") },
       //{ caption: "research paper 2", image: "/images/paper-2.svg", ...d("journal or conference", "month year", "one or two sentences summarising the paper.") },
     ],
   },
@@ -32,7 +32,7 @@ export const COLLECTIONS = {
 
 // ---------- EXPERIENCE: one folder per object. Copy a block to add a position. ----------
 export const EXPERIENCE = [
-  { label: "ai engineer", role: "ai engineer", company: "xcorre", dates: "july 2026 – october 2026", image: "/images/xcorre.PNG", description: "built backend using FAST API, built lung disease detection model, implemented hardware elements." },
+  { label: "ai engineer", role: "ai engineer", company: "xcorre", dates: "july 2026 – october 2026", image: "/images/xcorre.jpg", description: "built backend using FAST API, built lung disease detection model, implemented hardware elements." },
   { label: "data analysis and visualisation", role: "data visualisation", company: "kdd lab", dates: "july 2026 - august 2026", image: "/images/experience-2.svg", description: "confidence scoring models, geospatial data visualtion, data extraction." },
   { label: "lab demonstrator", role: "lab demonstrator", company: "fast nuces", dates: "january 2026 - may 2026", image: "/images/experience-3.svg", description: "taught 40+ students basics of programming and checked their lab tasks." },
 ];

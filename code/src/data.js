@@ -7,6 +7,8 @@ export const COLLECTIONS = {
     items: [
       { caption: "AI Certificate", image: "/images/AI certificate.png", ...d("fast nuces", "january 2026", "for physical ai and robotics.") },
       { caption: "IBM Certificate", image: "/images/IBM certificate.png", ...d("IBM Coursera", "july 2025", "introduction and basics of data science.") },
+      { caption: "Data Literacy from DataCamp", image: "/images/datacamp_datalit.jpeg", ...d("DataCamp Certification", "november 2026", "data analysis, data visualisation.") },
+      { caption: "Data Visualisation from Kaggle", image: "/images/kaggle_dataviz.jpg", ...d("Kaggle Course", "december 2026", "basics and fundamentals of data visualisation.") },
       { caption: "Edeviser Certificate", image: "/images/Edeviser Certificate.png", ...d("Edeviser", "September 2025", "marketing internship at edeviser.") },
     ],
   },
@@ -24,7 +26,7 @@ export const COLLECTIONS = {
   papers: {
     title: "research papers",
     items: [
-      { caption: "Flood Segmentation", image: "flood_segmentation.png", ...d("fast nuces", "in progress", "comparing diferrent datasets for flood segmentation models.") },
+      { caption: "Flood Segmentation", image: "/images/flood_segmentation.png", ...d("fast nuces", "in progress", "comparing flood segmentation model performance for seen and unseen regions, found a confounding variable.") },
       //{ caption: "research paper 2", image: "/images/paper-2.svg", ...d("journal or conference", "month year", "one or two sentences summarising the paper.") },
     ],
   },
